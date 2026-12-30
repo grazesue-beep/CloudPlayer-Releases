@@ -1,6 +1,6 @@
 # CloudPlayer Releases
 
-这是 CloudPlayer 的公开更新源仓库，只存放正式版本的发布资产；源代码仓库保持私有。
+这是 CloudPlayer 的公开更新源仓库，用于存放正式版本的发布资产。
 
 ## 发布资产
 
